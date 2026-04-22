@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualitech - EMS & Manufatura Eletrônica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container navbar">
+            <a href="index.html" class="logo-left">
+                <svg width="280" height="70" viewBox="0 0 340 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g transform="translate(0, 5)"><rect x="0" y="0" width="55" height="55" rx="4" fill="#E65100"/><rect x="35" y="20" width="55" height="55" rx="4" fill="#0056b3"/><circle cx="45" cy="35" r="26" fill="white"/><rect x="50" y="22" width="35" height="3.5" fill="white"/><rect x="50" y="28" width="35" height="3.5" fill="white"/><rect x="50" y="34" width="35" height="3.5" fill="white"/><rect x="50" y="40" width="35" height="3.5" fill="white"/><rect x="50" y="46" width="35" height="3.5" fill="white"/><rect x="35" y="58" width="45" height="6" fill="white" rx="2"/></g>
+                    <text x="100" y="58" font-family="'Roboto', sans-serif" font-weight="900" font-size="42" fill="#0056b3" letter-spacing="-2">QUALITECH</text>
+                    <text x="102" y="80" font-family="'Roboto', sans-serif" font-weight="500" font-size="14" fill="#555555" letter-spacing="3">INDÚSTRIA ELETRÔNICA</text>
+                </svg>
+            </a>
+            <div class="menu-wrapper">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="active-link"><span>Início</span></a></li>
+                    <li><a href="capacidade.html"><span>Capacidade Técnica</span></a></li>
+                    <li><a href="qualidade.html"><span>Qualidade & ESG</span></a></li>
+                    <li><a href="#contato"><span>Contato</span></a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>EXCELÊNCIA EM EMS E MONTAGEM DE KITS COMPLETOS</h1>
+            <p>Uma das melhores empresas EMS do Polo Industrial de Manaus. Soluções completas em PCBs, industrialização de cabos e montagem de kits de acessórios prontos para embalagem.</p>
+            <div class="hero-btns">
+                <a href="capacidade.html" class="btn btn-primary">VER CAPACIDADE INDUSTRIAL</a>
+                <a href="#contato" class="btn btn-outline">FALAR COM ENGENHARIA</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll fade-right">
+                    <div class="section-title">
+                        <h2>QUEM SOMOS</h2>
+                        <p>Rumo ao Sucesso Sustentado desde 2000</p>
+                    </div>
+                    <div class="text-justified">
+                        <p>Fundada em outubro de 2000, a <strong>Qualitech</strong> iniciou suas atividades montando PCBs para jogos eletrônicos e som automotivo. Com investimentos contínuos em máquinas de auto-inserção, expandimos nossa carteira para grandes players como LG, Elgin e Ventisol.</p>
+                        <p style="margin-top:15px;">Nosso objetivo é alcançar o <strong>Sucesso Sustentado</strong>, sendo referência em manufatura de produtos eletrônicos de consumo, focada na mais alta qualidade e satisfação de clientes e colaboradores.</p>
+                    </div>
+                    <div class="quality-policy animate-on-scroll fade-up delay-200">
+                        <h3><i class="fas fa-certificate"></i> CERTIFICAÇÃO ISO 9001:2015</h3>
+                        <p>Atendemos aos requisitos dos clientes com produtos e serviços que satisfazem suas necessidades, promovendo a melhoria contínua e a conscientização ambiental.</p>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll fade-left">
+                    <div class="image-stack">
+                        <!-- CORREÇÃO AQUI: Adicionado onerror para carregar imagem online se a local falhar -->
+                        <img src="foto-empresa-1.jpg" 
+                             alt="Linha de Produção Qualitech" 
+                             class="img-top" 
+                             onerror="this.src='https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                        
+                        <img src="foto-empresa-2.jpg" 
+                             alt="Montagem de Kits" 
+                             class="img-bottom" 
+                             onerror="this.src='https://images.unsplash.com/photo-1598555836219-5f8e72d3f728?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                    <div class="bg-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="clientes" class="clients-section">
+        <div class="container">
+            <p class="clients-title">Empresas que confiam na nossa tecnologia</p>
+            <div class="clients-logos-grid">
+                <div class="client-item"><h3>LG</h3><small>Power PCB / Remote</small></div>
+                <div class="client-item"><h3>ELGIN</h3><small>Ar Condicionado</small></div>
+                <div class="client-item"><h3>VENTISOL</h3><small>Micro-ondas / AC</small></div>
+                <div class="client-item"><h3>TCL</h3><small>Technology / Remote</small></div>
+                <div class="client-item"><h3>PHILCO</h3><small>Micro-ondas</small></div>
+                <div class="client-item"><h3>VIVENSIS</h3><small>Remote / Power</small></div>
+                <div class="client-item"><h3>POLYVOX</h3><small>Audio / Power</small></div>
+                <div class="client-item"><h3>FUTURA</h3><small>DVR / Câmeras</small></div>
+                <div class="client-item"><h3>VERTYS</h3><small>PCB / Remote</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="capacidade-resumo" class="stats-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>CAPACIDADE INDUSTRIAL</h2>
+                <p>Resumo de nossa operação (Dados Jan 2026)</p>
+            </div>
+            <div class="dashboard-grid">
+                <div class="stat-card animate-on-scroll fade-up">
+                    <div class="stat-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="stat-number" data-target="631500">0</div>
+                    <div class="stat-label">Comp./Hora (SMD)</div>
+                    <a href="capacidade.html">Ver detalhes técnicos &rarr;</a>
+                </div>
+                <div class="stat-card animate-on-scroll fade-up delay-100">
+                    <div class="stat-icon"><i class="fas fa-plug"></i></div>
+                    <div class="stat-number" data-target="272000">0</div>
+                    <div class="stat-label">Comp./Hora (PTH)</div>
+                    <a href="capacidade.html">Ver detalhes técnicos &rarr;</a>
+                </div>
+                <div class="stat-card animate-on-scroll fade-up delay-200">
+                    <div class="stat-icon"><i class="fas fa-box-open"></i></div>
+                    <div class="stat-number" data-target="30000">0</div>
+                    <div class="stat-label">Kits Completos/Dia</div>
+                    <a href="capacidade.html">Ver detalhes técnicos &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-kitting">
+        <div class="container">
+            <div class="section-title animate-on-scroll fade-up">
+                <h2>MONTAGEM DE KITS COMPLETOS</h2>
+                <p>Mais do que fabricar cabos, entregamos a solução completa de acessórios</p>
+            </div>
+            <div class="kitting-grid">
+                <div class="animate-on-scroll fade-right">
+                    <h3>O Que Inclui o Nosso Kit?</h3>
+                    <p>A Qualitech recebe todos os componentes soltos e realiza a montagem, conferência e embalagem do kit completo, pronto para a caixa do produto final (TV, Micro-ondas, Ar Condicionado).</p>
+                    <ul class="kitting-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>Cabos:</strong> HDMI, Display Port, Força, Vídeo.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Controles:</strong> Padrão, 3D, Motion, Smart.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Itens:</strong> Pilhas, Manuais, Sacos, Espumas.</li>
+                    </ul>
+                </div>
+                <div class="animate-on-scroll fade-left kitting-benefit">
+                    <i class="fas fa-boxes"></i>
+                    <h4>Benefícios para o Cliente</h4>
+                    <p>Redução drástica da complexidade logística. Você recebe um único item (o Kit) pronto para uso, garantindo compatibilidade total e economia de custos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="videos-producao">
+        <div class="container">
+            <div class="section-title animate-on-scroll fade-up">
+                <h2>LINHA DE PRODUÇÃO EM AÇÃO</h2>
+                <p>Confira nossa tecnologia SMD e processos de montagem de kits.</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card animate-on-scroll fade-up delay-100">
+                    <div class="video-wrapper">
+                        <video muted loop autoplay playsinline poster="capa-smd.jpg">
+                            <source src="video-smd.mp4" type="video/mp4">
+                            <!-- Fallback image se vídeo não existir -->
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800" alt="SMD" style="width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0;">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h4><i class="fas fa-microchip"></i> Montagem SMD</h4>
+                        <p>Linhas Fuji de alta velocidade posicionando componentes com precisão micrométrica.</p>
+                    </div>
+                </div>
+                <div class="video-card animate-on-scroll fade-up delay-200">
+                    <div class="video-wrapper">
+                        <video muted loop autoplay playsinline poster="capa-kits.jpg">
+                            <source src="video-kits.mp4" type="video/mp4">
+                             <!-- Fallback image se vídeo não existir -->
+                             <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800" alt="Kits" style="width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0;">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h4><i class="fas fa-boxes"></i> Montagem de Kits Completos</h4>
+                        <p>Conferência e montagem de Controles, Cabos HDMI/Fonte e Pilhas em um único kit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <div class="section-title animate-on-scroll fade-up">
+                <h2>VAMOS CONVERSAR?</h2>
+                <p>Solicite um orçamento para PCBs, Cabos ou Montagem de Kits</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info animate-on-scroll fade-left">
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Endereço:</strong><br>Rua Flor de Pedra, 51 A - Crespo<br>Manaus - AM</div></div>
+                    <div class="info-item"><i class="fas fa-envelope"></i><span>comercial@qualitech.com.br</span></div>
+                    <div class="info-item"><i class="fab fa-whatsapp"></i><span>(92) 99999-9999</span></div>
+                    <div class="info-item"><i class="fas fa-shield-alt"></i><span>ISO 9001:2015 Certified</span></div>
+                </div>
+                <div class="contact-form animate-on-scroll fade-right">
+                    <form id="whatsapp-form">
+                        <input type="text" id="nome" placeholder="NOME DA EMPRESA" required>
+                        <input type="email" id="email" placeholder="E-MAIL" required>
+                        <input type="tel" id="telefone" placeholder="TELEFONE">
+                        <textarea rows="5" id="mensagem" placeholder="Sua necessidade..." required></textarea>
+                        <button type="submit">ENVIAR VIA WHATSAPP <i class="fab fa-whatsapp"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <strong>QUALITECH INDÚSTRIA COMÉRCIO E REPRESENTAÇÕES LTDA</strong>
+            <p>&copy; 2000-2026 TODOS OS DIREITOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5592999999999" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <div class="chat-widget-btn" onclick="toggleChat()"><i class="fas fa-robot"></i></div>
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div><h4>Assistente Qualitech</h4><span>Online</span></div><button class="close-chat" onclick="toggleChat()">×</button></div>
+        <div class="chat-body" id="chatBody"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
